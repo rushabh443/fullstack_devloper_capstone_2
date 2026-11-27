@@ -1,0 +1,105 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact Us - Cars Dealership</title>
+
+    <link rel="stylesheet" href="{% static 'bootstrap.min.css' %}">
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand navbar-light"
+     style="background-color:darkturquoise;">
+    <a class="navbar-brand" href="/">
+        <h2>Dealerships</h2>
+    </a>
+
+    <ul class="navbar-nav">
+        <li class="nav-item">
+            <a class="nav-link" href="/">Home</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" href="/about">About Us</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link active" aria-current="page"
+               href="/contact">Contact Us</a>
+        </li>
+    </ul>
+</nav>
+
+<div class="container mt-5 mb-5">
+
+    <h1 class="text-center mb-4">Contact Us</h1>
+
+    <p class="text-center mb-4">
+        Have questions about our vehicles, dealerships or services?
+        Our customer support team is here to help you.
+    </p>
+
+    <div class="card shadow">
+        <div class="row">
+
+            <div class="col-md-6 p-4">
+                <img src="{% static 'contactus.png' %}"
+                     class="img-fluid"
+                     alt="Contact our customer support team">
+            </div>
+
+            <div class="col-md-6 p-4">
+
+                <h3>Get in Touch</h3>
+                <hr>
+
+                <h5>Head Office</h5>
+                <p>Cars Dealership<br>
+                   100 Main Street<br>
+                   Kansas City, Kansas, USA
+                </p>
+
+                <h5>Customer Support</h5>
+                <p>
+                    Email:
+                    <a href="mailto:support@example.com">
+                        support@example.com
+                    </a>
+                    <br>
+                    Phone: +1 (913) 555-0100
+                </p>
+
+                <h5>Sales Department</h5>
+                <p>
+                    Email:
+                    <a href="mailto:sales@example.com">
+                        sales@example.com
+                    </a>
+                    <br>
+                    Phone: +1 (913) 555-0101
+                </p>
+
+                <h5>Business Hours</h5>
+                <p>
+                    Monday - Saturday: 9:00 AM - 6:00 PM<br>
+                    Sunday: Closed
+                </p>
+
+            </div>
+        </div>
+    </div>
+
+    <p class="text-center text-muted mt-3">
+        Demonstration contact information for an educational project.
+    </p>
+
+</div>
+
+<footer class="bg-dark text-white text-center p-3">
+    Cars Dealership | Full Stack Development Capstone Project
+</footer>
+
+</body>
+</html>
